@@ -1,0 +1,36 @@
+GDRE Tools v2.7.4
+macOS 27.2.1, Apple M2 (Apple8), metal
+Opening file: ~/Downloads/Rabid-main/Rabid.pck
+Multiple passing candidates for bytecode version 13:
+3.5.0-stable (a7aad78), 3.2.0-stable (5565f55)
+Choosing only one that matches engine version: 3.5.0-stable (a7aad78).
+Loaded 41 imported files
+Detected Engine Version: 3.5.1
+Detected Bytecode Revision: 3.5.0-stable (a7aad78)
+Verified 101 files, no errors detected!
+Extracted 101 files, no errors detected!
+Saved project config.
+
+
+********************************EXPORT REPORT********************************
+
+Totals:                                 
+Decompiled scripts:                     19
+Scripts not decompiled:                 0
+Imported resources for export session:  41
+Successfully converted:                 41
+Lossy:                                  0
+Rewrote metadata:                       0
+Non-importable conversions:             0
+Not converted:                          0
+Failed conversions:                     0
+-------------
+
+
+
+------------------------------------------------------------------------------------
+
+Use Godot editor version 3.5.1 to edit the project.
+
+*******************************************************************************
+
